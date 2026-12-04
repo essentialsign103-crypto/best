@@ -1,0 +1,65 @@
+# Local secrets and environment files. Keep the checked-in template available.
+.env
+.env.*
+!.env.example
+
+# Private keys, certificates, local credentials, and local service state.
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+*.cer
+*.der
+*.jks
+*.keystore
+id_rsa*
+id_ed25519*
+*.secret
+*.secrets
+credentials.*
+secrets.*
+.ssh/
+.supabase/
+supabase/.temp/
+
+# Build output, local tooling, and generated test artifacts.
+.next/
+node_modules/
+.turbo/
+.vercel/
+out/
+dist/
+build/
+coverage/
+test-results/
+playwright-report/
+blob-report/
+cypress/videos/
+cypress/screenshots/
+
+# Local databases, logs, and temporary files.
+*.sqlite
+*.sqlite3
+*.db
+*.db-*
+*.sqlite-*
+*.log
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
+*~
+tmp/
+temp/
+*.tsbuildinfo
+
+# Local editor and operating-system files.
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.fleet/
+.history/

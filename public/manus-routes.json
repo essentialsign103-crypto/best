@@ -1,0 +1,17 @@
+{
+  "routes": [
+    { "path": "/", "title": "SecureVault" },
+    { "path": "/sign-in", "title": "Sign in" },
+    { "path": "/register", "title": "Create account" },
+    { "path": "/forgot-password", "title": "Reset password" },
+    { "path": "/update-password", "title": "Update password" },
+    { "path": "/verify-email", "title": "Verify email" },
+    { "path": "/dashboard", "title": "Overview" },
+    { "path": "/dashboard/items", "title": "All Items" },
+    { "path": "/dashboard/favorites", "title": "Favorites" },
+    { "path": "/dashboard/password-generator", "title": "Password Generator" },
+    { "path": "/dashboard/security", "title": "Security Center" },
+    { "path": "/dashboard/devices", "title": "Trusted Devices" },
+    { "path": "/dashboard/settings", "title": "Settings" }
+  ]
+}
