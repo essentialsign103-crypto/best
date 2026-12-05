@@ -20,6 +20,11 @@
 - [x] **Preserve cryptographic implementation gates.** Keep FIND-H2 and FIND-H3 open; Phase 3B and Phase 3C implementation remain unauthorized. Do not implement Argon2id, AES-GCM vault encryption, DEK wrapping, recovery-key cryptography, plaintext credential persistence, vault database tables, migrations, Supabase changes, authentication-architecture changes, or cryptographic-document changes. Do not claim zero-knowledge security.
 - [ ] **Validate the delivered scope.** Run lint, TypeScript checks, and the production build; check dashboard routes, unauthenticated protection, generator behavior and lack of persistence/transmission, honest unavailable-feature labels, and continued `.env.local` exclusion. Report exact results, changed files, blockers, and remaining risks without claiming unrun checks passed.
 
+## Product requirements documentation
+
+- [x] **Define the complete personal password-manager requirements before implementation.** Create [the credential-management requirements document](docs/VAULT-CREDENTIAL-MANAGEMENT-REQUIREMENTS.md) covering multiple independent accounts, a versioned record model, categories/tags, CRUD and organization, clipboard privacy, the browser-only generator, locked-vault experience, future capabilities, and explicit current-versus-planned statuses.
+- [x] **Preserve the implementation boundary in product documentation.** State that All Items and Favorites are placeholders, encrypted credential storage is not implemented, and FIND-H2/FIND-H3 remain open; do not authorize Phase 3B/3C or modify cryptographic architecture, application code, dependencies, or Supabase.
+
 ## Deferred product outcomes — implement only in their later approved phases
 
 - [ ] **Authentication and vault access.** Provide secure account registration and login; email verification; a separate vault master password; secure vault unlocking; automatic vault locking; and recovery-key-based vault recovery. The vault encryption key must be separate from account authentication credentials. The server must never receive the vault master password, decrypted vault data, or plaintext encryption keys.

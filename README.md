@@ -15,6 +15,7 @@ The dashboard does not load vault data. No vault credentials or cryptographic op
 - [Application architecture](docs/ARCHITECTURE.md) defines modular boundaries, data flow, and security constraints.
 - [Phase 1 inspection report](docs/PHASE-1-REPORT.md) records the initial workspace and architecture deliverables.
 - [TODO](TODO.md) tracks approved product requirements and deferred features.
+- [Vault credential-management requirements](docs/VAULT-CREDENTIAL-MANAGEMENT-REQUIREMENTS.md) defines the planned personal password-manager behavior and current implementation limits.
 - Supabase browser and server clients are separate; server cookies use the async App Router API and `src/proxy.ts` refreshes sessions.
 - Protected routes must call a server-side `auth.getUser()` guard. Client session state is not an authorization boundary.
 - Only the public Supabase URL and publishable key are supported. No service-role credential is accepted or exposed.
